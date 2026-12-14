@@ -13,6 +13,8 @@ LAYOUT = MASTER.split("% BEGIN print-page layout", 1)[1].split(
     "% END print-page layout", 1)[0]
 BOOK_CONTENTS = MASTER.split(r"\newcommand{\BookChapterLinkArray}", 1)[1].split(
     r"\newcommand{\BookExtraLinkText}", 1)[0]
+CHAPTER_NUMBERING = MASTER.split(r"\newcommand{\WeStartChapterPageNumbering}", 1)[1].split(
+    "\n}\n", 1)[0] + "\n}\n"
 
 
 @unittest.skipUnless(shutil.which('pdflatex') and shutil.which('pdfinfo'), 'TeX or Poppler unavailable')
@@ -137,6 +139,33 @@ class PrintPagingTests(unittest.TestCase):
             with self.subTest(mode=mode):
                 for values in self.render(mode=mode).values():
                     self.assertAlmostEqual(values[2], values[3], places=3)
+
+    @unittest.skipUnless(shutil.which("pdftotext"), "Poppler unavailable")
+    def test_kdp_chapter_page_one_starts_on_physical_recto(self):
+        for prior_pages in (1, 2):
+            with self.subTest(prior_pages=prior_pages), tempfile.TemporaryDirectory() as temp:
+                source = Path(temp) / "fixture.tex"
+                source.write_text(
+                    r"\documentclass{book}\usepackage{geometry,hyperref}"
+                    r"\newif\ifConfigOutputModeTech\newif\ifConfigKDPOn\ConfigKDPOntrue"
+                    + LAYOUT + r"\newcommand{\WeStartChapterPageNumbering}" + CHAPTER_NUMBERING
+                    + r"\begin{document}\hypersetup{pageanchor=false}\pagestyle{empty}"
+                    + r"\noindent Prior page\clearpage" * prior_pages
+                    + r"\setcounter{page}{1}\WeStartChapterPageNumbering"
+                    + r"\noindent Chapter page \thepage\clearpage"
+                    + r"\noindent Chapter page \thepage\end{document}"
+                )
+                result = subprocess.run(
+                    ["pdflatex", "-interaction=nonstopmode", "-halt-on-error", source.name],
+                    cwd=temp, capture_output=True, text=True,
+                )
+                self.assertEqual(result.returncode, 0, result.stdout[-4000:])
+                extracted = subprocess.check_output(
+                    ["pdftotext", str(source.with_suffix(".pdf")), "-"], text=True,
+                )
+                pages = [page.strip() for page in extracted.split("\f")[:-1]]
+                heading = ["Prior page"] * prior_pages + [""] * (prior_pages % 2)
+                self.assertEqual(pages, heading + ["Chapter page 1", "Chapter page 2"])
 
     @unittest.skipUnless(shutil.which("lualatex") and shutil.which("pdfinfo")
                          and shutil.which("pdftotext"), "LuaLaTeX or Poppler unavailable")

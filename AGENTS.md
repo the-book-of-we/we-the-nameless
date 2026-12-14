@@ -16,3 +16,7 @@ Also be sure to read the files in the 'principles' directory in there. That is o
 
 It's in agents/principles
 
+For print-safe editions, start chapter page 1 on a physical recto so
+the binding margins face the spine. Count shipped pages before resetting
+chapter numbering, and build the wrap from the finished interior PDF.
+

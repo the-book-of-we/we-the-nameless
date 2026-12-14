@@ -3950,6 +3950,12 @@
 \newcommand{\WeStartChapterPageNumbering}{%
     \hypersetup{pageanchor=false}%
     \clearpage
+    % Page 1 needs a physical recto for the binding margin to face the spine.
+    \ifConfigKDPOn
+        \ifodd\ReadonlyShipoutCounter
+            \thispagestyle{empty}\null\clearpage
+        \fi
+    \fi
     \pagenumbering{arabic}%
     \hypersetup{pageanchor=true}%
 }
