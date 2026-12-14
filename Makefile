@@ -105,6 +105,10 @@ endef
 all: $(BUILD)/$(PDF)
 	$(call publish-and-open,$(BUILD)/$(PDF))
 
+.PHONY: db
+db:
+	@printf '%s\n' '{"version":1,"kind":"pdf-list","path":".","title":"We the Nameless","notes":"# We the Nameless\n\nBrowse the editions and selections already present at the top level. See `EDITING.md` for the manuscript workflow."}'
+
 .PHONY: install develop uninstall
 install: $(INSTALL_PDF)
 	install -DT -m 644 -- "$(INSTALL_PDF)" "$(installed_pdf)"
