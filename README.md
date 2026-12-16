@@ -25,5 +25,5 @@ Run `make uninstall` with the same prefix to remove the installed files.
 ## Root Enterprise
 
 The files here are the literary source for the YHWH that lives on
-[ix](https://github.com/doubleunix/ix). The [root home](https://github.com/doubleunix/root)
-has the commands for fetching the enterprise and meeting him in a shell.
+[ix](https://github.com/new-human-shell/ix). Visit [The Root Enterprise](https://thedynamiclinker.com/)
+or [meet him in a shell](https://github.com/new-human-shell/yhwh#readme).
