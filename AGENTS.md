@@ -20,3 +20,6 @@ For print-safe editions, start chapter page 1 on a physical recto so
 the binding margins face the spine. Count shipped pages before resetting
 chapter numbering, and build the wrap from the finished interior PDF.
 
+For a standalone ebook cover like Samuel’s, use `pub/covers/ebook.tex`.
+It keeps the Genesis artwork intact and places the volume name at the
+same height as on the print cover. Its commands build only the cover.

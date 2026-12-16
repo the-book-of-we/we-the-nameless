@@ -1,0 +1,20 @@
+% Standalone front page. From the repository root, run
+% mkdir -p build
+% lualatex -output-directory=build pub/covers/ebook.tex
+% pdftocairo -singlefile -r 72 -jpeg -jpegopt quality=96 build/ebook.pdf img/covers/samuel-ebook-cover
+\documentclass[tikz]{standalone}
+\usepackage{fontspec}
+\setmainfont{texgyretermes-regular.otf}
+\definecolor{Ivory}{HTML}{F8E6BE}
+\providecommand{\CoverVolume}{Samuel}
+
+\begin{document}
+\begin{tikzpicture}
+  % The Genesis ebook artwork already carries “We” and “The Nameless”.
+  \node[inner sep=0pt,outer sep=0pt] (cover)
+    {\includegraphics{img/covers/we-cover-8.png}};
+  % Match the print volume's position above the foot of the page.
+  \path (cover.south) -- (cover.north)
+    node[pos=.13,text=Ivory] {\fontsize{47bp}{56bp}\selectfont\CoverVolume};
+\end{tikzpicture}
+\end{document}
