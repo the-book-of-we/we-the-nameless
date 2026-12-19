@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="seir" width="1038" height="1515" viewBox="0 0 1038 1515">
+  <title>Seír y la tierra de Edom</title>
+  <desc>Al sur de Israel, desde el mar Muerto hasta el mar Rojo. La estrella señala la ciudad de un rey edomita de Génesis 36.</desc>
+  <style>
+    text { font-family: 'Kalam', 'Comic Neue', sans-serif; font-size: 28px; fill: #161716; }
+    .paper { fill: #ffffff; }
+    .water { fill: #145bb0; }
+    .road { fill: #803515; }
+    .town { fill: #161716; }
+    .star { fill: #561e6f; }
+    .line { stroke: #161716; fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .seas { stroke: #145bb0; }
+    .roads { stroke: #803515; stroke-dasharray: 9 10; }
+    .edom { stroke: #218528; stroke-width: 4; }
+    .big { font-size: 45px; letter-spacing: 6px; }
+    .area { font-size: 33px; letter-spacing: 4px; }
+    .label { font-size: 24px; }
+    .dark .paper { fill: #222222; }
+    .dark text, .dark .town { fill: #fafafa; }
+    .dark .water { fill: #64bfff; }
+    .dark .road { fill: #ceb15b; }
+    .dark .star { fill: #da91f0; }
+    .dark .line { stroke: #fafafa; }
+    .dark .seas { stroke: #64bfff; }
+    .dark .roads { stroke: #e47f54; }
+    .dark .edom { stroke: #9cd044; }
+  </style>
+  <defs>
+    <path id="hill" d="M-13 8l5-8 3 1L0-9q2-3 4 6l2 4 3-1 4 8"/>
+    <path id="king" class="star" d="M0-13 3-4 13-4 5 2 8 12 0 6-8 12-5 2-13-4-3-4Z"/>
+    <rect id="town" class="town" x="-6" y="-6" width="12" height="12" rx="1"/>
+  </defs>
+  <rect class="paper" width="1038" height="1515"/>
+  <g class="line roads">
+    <path d="M15 294Q55 268 79 233T130 145Q177 196 234 139T299 109Q344 107 364 85C399 64 404 61 404 27"/>
+    <path d="M177 174Q183 245 208 278T235 344Q265 387 264 418M19 775Q40 728 85 660C121 605 121 555 180 499Q207 458 263 418Q302 382 349 361T440 218"/>
+    <path d="M425 253Q466 282 478 303T551 349Q559 350 566 409T578 478Q583 505 637 492L671 458 665 396M613 36Q625 47 628 82T648 112Q667 124 678 172M678 164C654 170 635 205 611 236S585 322 570 375"/>
+    <path d="M805 128Q852 120 898 97L910 95M932 37Q924 57 912 83C898 141 961 88 975 129S1009 180 1012 212C1022 279 971 302 956 346M931 418Q917 461 886 497M866 492Q861 517 839 546C813 575 830 610 787 662S784 729 782 777Q783 822 757 823C706 833 741 877 719 936Q706 977 738 980C776 984 792 1005 823 1023Q894 1041 905 1105C924 1203 941 1251 948 1354"/>
+    <path d="M498 414Q457 454 420 473T371 522C305 575 296 601 312 636M295 540Q307 567 304 607M313 616C344 608 359 622 399 604S482 607 515 624Q554 634 567 652M16 682C74 689 77 782 128 804M365 714C379 741 422 721 403 759S427 793 431 802C449 820 468 791 482 835L504 854"/>
+    <path d="M590 913C590 984 569 999 550 1050S513 1072 489 1140Q457 1190 455 1226C451 1252 419 1270 429 1319Q430 1369 421 1410M278 1156Q307 1190 359 1208C381 1217 401 1245 431 1272"/>
+  </g>
+  <g class="line seas">
+    <path d="M8 253Q61 196 87 158T137 89Q164 55 188 10M130 143Q146 151 158 192C154 215 170 207 165 235S163 251 168 274Q165 296 187 306Q201 340 219 336Q239 358 260 344C278 346 278 323 302 330Q316 334 328 327C347 339 358 322 378 328Q395 317 404 324Q423 307 452 319T493 337"/>
+    <path d="M688 17C698 31 675 42 688 54S679 85 684 107C677 123 691 127 684 146Q678 163 681 184Q675 216 684 219C696 246 669 232 677 263C670 276 683 291 669 305Q660 324 669 338C653 352 676 366 665 385S685 410 695 407Q711 419 723 416L745 422Q763 421 773 397Q752 392 738 385C715 373 757 363 764 354Q767 338 744 334Q735 332 729 316Q724 311 709 309C704 303 712 287 724 278Q739 258 746 229Q757 207 755 236Q746 258 760 274C779 274 769 253 782 245Q786 227 792 205C783 181 803 183 794 163Q789 152 800 139Q807 121 798 96Q796 84 804 70Q798 44 808 30L808 17"/>
+    <path d="M766 354L773 397M772 401Q747 445 723 471Q713 483 739 478Q755 476 750 492Q766 500 775 487C789 480 793 505 803 494Q820 487 827 508Q854 501 866 495Q879 506 900 501Q911 495 910 513Q925 510 936 524Q950 529 958 516Q971 514 975 531Q990 528 1014 547"/>
+    <path stroke-dasharray="8 9" d="M17 769C62 766 103 824 128 803M304 1035Q331 1030 323 961Q323 947 341 945Q350 927 378 941Q410 969 438 951Q473 951 493 909Q547 814 555 772Q578 724 614 651C623 601 663 575 670 523Q673 512 689 501L704 464 728 418M180 1171Q217 1157 230 1153Q276 1111 303 1107"/>
+    <path d="M238 933C249 957 282 946 269 978Q265 993 282 995Q283 1009 277 1018Q281 1031 305 1036M315 1500Q335 1477 349 1446T378 1414Q402 1401 426 1418Q435 1434 422 1468L417 1500"/>
+  </g>
+  <g class="line edom">
+    <path d="M779 361L773 398Q755 435 720 443Q679 451 672 468C657 495 649 512 645 541Q642 561 629 573C571 640 626 648 530 664C474 672 480 679 434 680Q410 683 364 715C325 743 296 728 259 758C216 779 164 778 147 784Q126 790 126 824Q121 849 142 847C161 844 138 873 165 909Q171 918 199 925C237 932 284 940 303 960Q310 969 305 993C312 1019 298 1020 308 1041C321 1060 293 1065 308 1091Q310 1113 297 1127Q253 1191 267 1228Q265 1242 276 1258Q277 1289 290 1298Q303 1314 311 1339Q321 1357 349 1367Q353 1387 367 1390Q374 1392 377 1414M425 1418Q445 1381 474 1394C505 1404 500 1418 532 1388T579 1350Q596 1317 608 1288C640 1246 682 1240 701 1183Q717 1166 710 1146Q724 1132 730 1114Q777 1105 808 1064C826 1041 815 1025 830 998C846 923 832 863 845 791C861 723 845 706 863 642C859 607 887 552 881 502C874 474 860 454 841 450Q830 424 801 426Q776 428 773 398L787 405M772 385L778 361"/>
+  </g>
+  <g class="line">
+    <use xlink:href="#hill" x="838" y="40"/><use xlink:href="#hill" x="833" y="78"/><use xlink:href="#hill" x="825" y="152"/>
+    <use xlink:href="#hill" x="655" y="235"/><use xlink:href="#hill" x="641" y="272"/><use xlink:href="#hill" x="640" y="311"/><use xlink:href="#hill" x="628" y="359"/><use xlink:href="#hill" x="628" y="399"/><use xlink:href="#hill" x="629" y="439"/>
+    <use xlink:href="#hill" x="528" y="397"/><use xlink:href="#hill" x="532" y="434"/><use xlink:href="#hill" x="509" y="452"/><use xlink:href="#hill" x="477" y="490"/><use xlink:href="#hill" x="505" y="511"/><use xlink:href="#hill" x="528" y="499"/><use xlink:href="#hill" x="479" y="533"/>
+    <use xlink:href="#hill" x="755" y="565"/><use xlink:href="#hill" x="740" y="611"/><use xlink:href="#hill" x="727" y="664"/><use xlink:href="#hill" x="745" y="728"/><use xlink:href="#hill" x="717" y="768"/><use xlink:href="#hill" x="688" y="804"/>
+    <use xlink:href="#hill" x="451" y="722"/><use xlink:href="#hill" x="478" y="734"/><use xlink:href="#hill" x="498" y="746"/><use xlink:href="#hill" x="455" y="756"/>
+    <use xlink:href="#hill" x="186" y="864"/><use xlink:href="#hill" x="212" y="851"/><use xlink:href="#hill" x="236" y="871"/><use xlink:href="#hill" x="211" y="887"/><use xlink:href="#hill" x="282" y="906"/>
+    <use xlink:href="#hill" x="661" y="980"/><use xlink:href="#hill" x="638" y="1012"/><use xlink:href="#hill" x="617" y="1041"/><use xlink:href="#hill" x="592" y="1073"/><use xlink:href="#hill" x="567" y="1109"/><use xlink:href="#hill" x="544" y="1142"/>
+    <use xlink:href="#hill" x="639" y="1167"/><use xlink:href="#hill" x="615" y="1194"/><use xlink:href="#hill" x="599" y="1223"/><use xlink:href="#hill" x="568" y="1248"/><use xlink:href="#hill" x="544" y="1282"/><use xlink:href="#hill" x="519" y="1315"/>
+  </g>
+  <use xlink:href="#town" x="130" y="142"/><use xlink:href="#town" x="292" y="198"/>
+  <use xlink:href="#town" x="785" y="357"/><use xlink:href="#town" x="788" y="405"/>
+  <use xlink:href="#king" x="719" y="936"/>
+  <text x="142" y="130" style="font-size:34px">Gaza</text><text x="309" y="193">Siclag</text>
+  <text x="437" y="196" class="big">ISRAEL</text><text x="843" y="270" class="big">MOAB</text>
+  <text x="708" y="150" class="water">Mar</text><text x="695" y="183" class="water">Muerto</text>
+  <text x="799" y="361" class="label">¿Ruinas de Sodoma?</text><text x="801" y="407" class="label">¿Ruinas de Gomorra?</text>
+  <text transform="translate(224 579) rotate(-43)" class="area">AMALECITAS</text>
+  <text transform="translate(205 683) rotate(-4)" class="area" text-anchor="middle">DESIERTO<tspan x="0" dy="44">DE ZIN</tspan></text>
+  <text transform="translate(582 800) rotate(-65)" class="water" letter-spacing="5">ARABÁ</text>
+  <text transform="translate(809 856) rotate(-80)" class="road">Camino del Rey</text>
+  <text transform="translate(286 841) rotate(-3)" class="big">SEÍR</text><text x="548" y="895" class="big">EDOM</text>
+  <text x="144" y="1048" text-anchor="middle" class="area">DESIERTO<tspan x="144" dy="48">DE PARÁN</tspan></text>
+  <text transform="translate(465 1312) rotate(-51)" letter-spacing="2.5">TIERRA DE LOS TEMANITAS</text>
+  <text x="388" y="1456" text-anchor="middle" class="water">Mar<tspan x="388" dy="32">Rojo</tspan></text>
+  <path class="line" d="M488 1437l-9 50"/><path class="town" d="M473 1475l16 3-11 15Z"/>
+  <text x="550" y="1457" text-anchor="middle" class="label">HACIA<tspan x="550" dy="30">MADIÁN</tspan></text>
+  <g class="line">
+    <path d="M743 1329H887M743 1317v22M779 1325v4M815 1319v14M851 1325v4M887 1319v11M765 1329v6M788 1329v4M810 1329v4M832.5 1329v10"/>
+    <rect x="670" y="1393" width="335" height="80" rx="16" stroke-width="2.5"/>
+  </g>
+  <text x="743" y="1309" class="label" text-anchor="middle">0<tspan x="815">10</tspan><tspan x="895">20 mi</tspan><tspan x="743" y="1362">0</tspan><tspan x="854">20 km</tspan></text>
+  <use xlink:href="#king" x="699" y="1420"/>
+  <text x="720" y="1428" class="label">Ciudad de un rey edomita<tspan x="720" dy="30">(Génesis 36)</tspan></text>
+</svg>
